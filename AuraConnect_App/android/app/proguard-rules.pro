@@ -1,0 +1,4 @@
+-keep class * extends androidx.room.RoomDatabase { <init>(); }
+-keep class androidx.work.impl.WorkDatabase_Impl { <init>(); }
+-keep class com.google.android.gms.internal.mlkit_vision_digital_ink.** { *; }
+-keep class com.google.mlkit.** { *; }
